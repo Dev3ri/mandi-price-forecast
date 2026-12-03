@@ -154,7 +154,7 @@
     "days_since_start"
   ],
   "series_start_date": "2023-06-06",
-  "trained_at": "2026-12-02T16:44:26.947271+00:00",
+  "trained_at": "2026-12-03T19:32:37.391847+00:00",
   "backtest_mae": 125.775,
   "naive_backtest_mae": 125.77,
   "backtest_rmse": 260.277,
